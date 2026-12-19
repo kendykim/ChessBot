@@ -5,7 +5,11 @@
 >
 > You are solely responsible for how you use this software and for the consequences of your actions. The author accepts no responsibility for account restrictions, bans, or losses resulting from your misuse of the bot.
 
-# Chess.com Bot
+<h1 align="center">
+  <img src="./ico/logo.png" alt="Chess.com Bot logo" width="120" height="120">
+  <br>
+  Chess.com Bot
+</h1>
 
 A Windows desktop application for experimenting with chess engines and computer vision. It reads a visible chessboard from the screen, reconstructs the position, and displays a move from the selected engine. Use it only in environments that explicitly permit engine assistance and automation.
 
