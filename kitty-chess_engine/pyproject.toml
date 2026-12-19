@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kitty-chess-engine"
+version = "0.1.0"
+description = "A standalone Python chess engine with persistent online learning"
+requires-python = ">=3.10"
+dependencies = ["chess>=1.10"]
+
+[project.scripts]
+kitty-chess = "kitty_chess.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
