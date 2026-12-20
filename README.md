@@ -85,4 +85,4 @@ A slow reply does not count as a solved puzzle. The solver waits for a terminal 
 
 Local preferences are stored in `config.cfg`. To change the window appearance, open **Settings > Game > Theme**. **System** follows the Windows app theme.
 
-[Watch the project demo](https://youtu.be/IrRqvy0pPSw)
+[Watch the project demo](https://youtu.be/zQnOsjwwWNM)
